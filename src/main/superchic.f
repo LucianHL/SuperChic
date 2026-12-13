@@ -574,8 +574,7 @@ c      mwx=80.318d0
 
       if(calc_tau_coeff)then
          if(proc.ne.58)then
-            print*
-            &,'[calc_tau_coeff] can only be true for tau tau - set to false'
+            print*,'[calc_tau_coeff] can only be true for tau tau - set to false'
             calc_tau_coeff=.false.
          endif
       endif
